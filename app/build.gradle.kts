@@ -12,8 +12,8 @@ android {
         applicationId = "com.kmelect.freesafeauth"
         minSdk = 26
         targetSdk = 34
-        versionCode = 4
-        versionName = "1.0.3"
+        versionCode = 5
+        versionName = "1.0.4"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -42,6 +42,10 @@ dependencies {
     androidTestImplementation(composeBom)
 
     implementation("androidx.activity:activity-compose:1.9.0")
+    constraints {
+        // 避免旧版 FragmentActivity 拒绝 Activity Result API 生成的权限请求码。
+        implementation("androidx.fragment:fragment:1.7.1")
+    }
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")

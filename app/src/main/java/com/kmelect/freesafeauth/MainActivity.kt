@@ -99,6 +99,7 @@ import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
@@ -901,10 +902,13 @@ fun HomeScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("FreeSafeAuth", fontWeight = FontWeight.Bold) },
+                title = { Text("FreeSafeAuth", fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis) },
                 actions = {
                     TextButton(onClick = onAllowScreenshot, enabled = !screenshotUnlockActive) {
-                        Text(if (screenshotUnlockActive) t("已解锁", "Unlocked", "解除中", "허용됨") else t("允许截屏一次", "One shot", "1回撮影", "1회 캡처"))
+                        Text(
+                            if (screenshotUnlockActive) t("已解锁", "Unlocked", "解除中", "허용됨")
+                            else t("允许截屏一次", "Allow 1 screenshot", "画面撮影を1回許可", "캡처 1회 허용")
+                        )
                     }
                     TextButton(onClick = onSettings) { Text(t("设置", "Settings", "設定", "설정")) }
                 },

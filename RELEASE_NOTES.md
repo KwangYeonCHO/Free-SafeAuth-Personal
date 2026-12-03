@@ -1,25 +1,25 @@
-# FreeSafeAuth Personal v1.0.3
+# FreeSafeAuth Personal v1.0.4
 
 ## English
 
 **No ads, no analytics, no login, and no server.**
 
-- Clarified the Chinese label for the one-time screenshot button. Biometric verification is unchanged.
-- Changing the app language updates the interface immediately. The settings row is always labeled `Language`.
+- Fixed a crash when opening the QR scanner without camera permission.
+- Clarified the one-time screenshot button in all four supported languages. Biometric verification is unchanged.
 
 ## 中文
 
 **无广告、无统计、无需登录、无服务器。**
 
-- 顶部按钮的中文改为「允许截屏一次」，生物识别验证流程不变。
-- 切换语言后界面立即刷新，无需退出设置页；语言设置项始终显示为 `Language`。
+- 修复尚未授予相机权限时，打开二维码扫描页会崩溃的问题。
+- 统一四种语言的「允许截屏一次」按钮文案，生物识别验证流程不变。
 
 ## 한국어
 
 **광고 없음, 통계 수집 없음, 로그인 없음, 서버 없음.**
 
-- 중국어 화면에서 1회 스크린샷 허용 버튼의 문구를 더 명확하게 바꿨습니다. 생체 인증 방식은 그대로입니다.
-- 앱 언어를 변경하면 화면에 즉시 반영됩니다. 설정의 언어 항목은 항상 `Language`로 표시됩니다.
+- 카메라 권한이 없는 상태에서 QR 코드 스캔 화면을 열 때 앱이 종료되는 문제를 수정했습니다.
+- 지원하는 네 가지 언어에서 화면 캡처를 한 번 허용하는 버튼의 문구를 명확하게 바꿨습니다. 생체 인증 방식은 그대로입니다.
 
 ## APK
 
